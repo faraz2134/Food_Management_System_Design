@@ -1,4 +1,5 @@
 import Users.Student;
+import delivery.Delivery;
 import food.Food;
 import food.Menu;
 import java.util.ArrayList;
@@ -6,7 +7,6 @@ import java.util.List;
 import order.Order;
 import order.OrderItems;
 import order.OrderStatus;
-
 public class demo {
 
 public static void main(String[] args) {
@@ -70,6 +70,8 @@ Order order2 = new Order(
         System.out.println("Order ID: " + order2.getOrderId());
         System.out.println("Status: " + order2.getStatus());
         order2.displayOrder();
+        Delivery delivery = new Delivery("123 Main St", "John Doe");
+        delivery.deliverOrder(order2);
 }
 
     
